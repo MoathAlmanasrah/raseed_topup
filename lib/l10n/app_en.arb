@@ -1,0 +1,119 @@
+{
+  "@@locale": "en",
+  "appName": "Raseed",
+  "currency": "AED",
+  "cancel": "Cancel",
+  "confirmTopUpTitle": "Confirm top-up",
+  "confirmTopUpMessage": "Charge {total} to add {amount} to {name}?",
+  "@confirmTopUpMessage": {
+    "placeholders": {
+      "total": { "type": "String" },
+      "amount": { "type": "String" },
+      "name": { "type": "String" }
+    }
+  },
+  "welcomeBack": "Welcome back",
+  "availableBalance": "Available balance",
+  "verified": "Verified",
+  "unverified": "Unverified",
+  "monthlyLeft": "Monthly left",
+  "perBeneficiary": "Per beneficiary",
+  "beneficiaries": "Beneficiaries",
+  "recentTopUps": "Recent top-ups",
+  "addBeneficiary": "Add beneficiary",
+  "noBeneficiaries": "No beneficiaries yet. Add a UAE number to start topping up.",
+  "noTopUps": "No top-ups yet.",
+  "offlineBanner": "You are offline. Showing the last saved balances.",
+  "tryAgain": "Try again",
+  "usedThisMonth": "{spent} of {limit} used this month",
+  "@usedThisMonth": {
+    "placeholders": {
+      "spent": { "type": "String" },
+      "limit": { "type": "String" }
+    }
+  },
+  "feeLabel": "Fee {amount}",
+  "@feeLabel": {
+    "placeholders": {
+      "amount": { "type": "String" }
+    }
+  },
+  "newBeneficiary": "New beneficiary",
+  "saveUaeNumber": "Save a UAE number",
+  "beneficiaryHint": "You can keep up to 5 active beneficiaries. Nicknames are limited to 20 characters.",
+  "nickname": "Nickname",
+  "nicknameHint": "My Etisalat",
+  "uaeMobile": "UAE mobile number",
+  "uaeMobileHint": "050 123 4567",
+  "saveBeneficiary": "Save beneficiary",
+  "topUp": "Top up",
+  "chooseAmount": "Choose amount",
+  "balanceAndFee": "Balance {balance}  ·  Fee {fee}",
+  "@balanceAndFee": {
+    "placeholders": {
+      "balance": { "type": "String" },
+      "fee": { "type": "String" }
+    }
+  },
+  "topUpAmount": "Top-up amount",
+  "serviceFee": "Service fee",
+  "totalCharge": "Total charge",
+  "confirmTopUp": "Confirm top-up",
+  "topUpSuccessful": "Top-up successful",
+  "topUpSuccessMessage": "{amount} was added to {name}.",
+  "@topUpSuccessMessage": {
+    "placeholders": {
+      "amount": { "type": "String" },
+      "name": { "type": "String" }
+    }
+  },
+  "feeCharged": "Fee charged: {amount}",
+  "@feeCharged": {
+    "placeholders": {
+      "amount": { "type": "String" }
+    }
+  },
+  "backToHome": "Back to home",
+  "settings": "Settings",
+  "openSettings": "Open settings",
+  "themeToggle": "Toggle theme",
+  "remainingLimit": "{amount} left this month",
+  "@remainingLimit": {
+    "placeholders": {
+      "amount": { "type": "String" }
+    }
+  },
+  "language": "Language",
+  "english": "English",
+  "arabic": "العربية",
+  "appearance": "Appearance",
+  "themeSystem": "System",
+  "themeLight": "Light",
+  "themeDark": "Dark",
+  "demoControls": "Demo controls",
+  "verificationHint": "Verification is owned by another feature. Use this switch to preview both monthly limits.",
+  "verifiedAccount": "Verified account",
+  "verifiedLimit": "Monthly limit AED 1,000 per beneficiary",
+  "unverifiedLimit": "Monthly limit AED 500 per beneficiary",
+  "errorNicknameRequired": "Nickname is required.",
+  "errorNicknameTooShort": "Nickname must be at least 2 characters.",
+  "errorNicknameTooLong": "Nickname cannot exceed 20 characters.",
+  "errorPhoneRequired": "Phone number is required.",
+  "errorPhoneInvalid": "Enter a valid UAE mobile number, for example 050 123 4567.",
+  "errorMaxBeneficiaries": "You can add a maximum of 5 active beneficiaries.",
+  "errorDuplicatePhone": "This phone number is already saved as a beneficiary.",
+  "errorInvalidAmount": "Please choose a valid top-up amount.",
+  "errorChooseAmount": "Choose a top-up amount first.",
+  "errorInsufficientBalance": "Insufficient balance. The amount and AED 3 fee must fit in your balance.",
+  "errorBeneficiaryLimit": "This beneficiary reached the monthly top-up limit.",
+  "errorTotalLimit": "You reached the monthly total limit of AED 3,000.",
+  "errorOfflineTopUp": "Top-up needs an internet connection.",
+  "errorOfflineAction": "This action needs an internet connection.",
+  "errorBeneficiaryNotFound": "Beneficiary not found.",
+  "errorOfflineNoCache": "You are offline and no saved data is available yet.",
+  "errorLoadFailed": "Unable to load your top-up data.",
+  "errorAddFailed": "Unable to add this beneficiary.",
+  "errorTopUpFailed": "Unable to complete this top-up.",
+  "errorVerifyFailed": "Unable to update verification status.",
+  "errorGeneric": "Something went wrong. Please try again."
+}
